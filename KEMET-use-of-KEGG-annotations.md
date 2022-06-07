@@ -8,8 +8,8 @@ The files extension **does not need to be modified**, neither the rest of file n
 To use annotations files, these need to be copied in the `KEMET/KEGG_annotations/` folder, created in the setup process.  
 
 -----
-- [bin1.emapper.annotations](https://github.com/Matteopaluh/KEMET/blob/main/toy/bin1.emapper.annotations) is an example of one of the files that can be generated using either eggNOG mapper command line program or the [web server](http://eggnog-mapper.embl.de/) (other file(s), which in this case would be `bin1.seed_orthologs`, are NOT used by KEMET and should NOT be included in the ).  
-To utilize this type of annotation within `kemet.py` script, the user will need to add the `-a` or `--annotation_format` argument, then write "eggnog": `-a eggnog`  
+- [bin1.emapper.annotations](https://github.com/Matteopaluh/KEMET/blob/main/toy/bin1.emapper.annotations) is an example of one of the files that can be generated using either eggNOG mapper command line program or the [web server](http://eggnog-mapper.embl.de/) (other files, e.g. in this case `bin1.seed_orthologs`, are NOT used by KEMET and should NOT be included in the annotation folder).  
+To use this type of annotation within `kemet.py` script, the user will need to add the `-a` or `--annotation_format` argument, then write "eggnog": `-a eggnog`  
 
 - [bin1.ko](https://github.com/Matteopaluh/KEMET/blob/main/toy/bin1.ko) is an example of a file generated via KAAS (KEGG Automatic Annotation Server), which can be accessed [here](https://www.genome.jp/tools/kaas/).  
 To utilize this type of annotation within `kemet.py` script, the user will need to add the `-a` or `--annotation_format` argument, then write "kaas": `-a kaas`  
