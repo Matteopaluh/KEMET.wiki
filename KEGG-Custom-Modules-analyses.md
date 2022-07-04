@@ -19,13 +19,15 @@ K01657+K01658, K01695+K01696, K01695+K06001
 
 # Custom .kk files format
 
-#### 1st line (header indications - appear in the report files):
+**1st line (header indications - appear in the report files):**  
 `<Module_ID>` (same as file name), an underscore character (`_`), `<longer_module_name>` to ease in understanding the report tables.  
+  
 
-#### 2nd until end/extra lines:
+**2nd until end/extra lines:**  
 Each line contains sequential KEGG orthologs alternatives for a single step (see example above), separated by a comma and a space (`, `).  
+  
 
-#### Extra lines (in case of more complex reaction relations):
+**Extra lines (in case of more complex reaction relations):**  
 - Adding a "COMPLEXES_LIST" tag at the end of the file enables multi-genes relations informations to be coded in the file, in the following line (e.g. K01657+K01658 for the first step of the module in the above exemple).  
 
 - Adding an "OPTIONAL_LIST" tag at the end of the file, as in [M00544](https://github.com/Matteopaluh/KEMET/blob/main/KEGG_MODULES/kk_files/M00544.kk) includes KOs which are not mandatory for a Module step to be considered complete, but KO presence/absence is still indicated in the report files.  
