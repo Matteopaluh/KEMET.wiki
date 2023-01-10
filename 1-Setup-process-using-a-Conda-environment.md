@@ -1,8 +1,14 @@
+## Premises
+
 0) Open a shell in the KEMET directory. Scripts execution should be enabled. If the opposite is true use  
 `chmod +x ./*.py`
 
+## Populate the working directory
+
 1) **Only for the first time**, run the `set_kemet_working-directory.py` script (if genome-scale models functionalities are wanted, add the `-G` parameter).  
 This will populate `KEMET` folder with other different subfolders, where input and outputs are to be stored.
+
+## Set input files
 
 2) Set input files into proper paths (**IMPORTANT**):  
 
@@ -21,12 +27,13 @@ The script requires an indication of the program used to generate input KEGG ann
 
 - (Optional) Pre-existing genome-scale models (GSMM or GEMs) using BiGG namespace (".xml" files) can be copied in the `KEMET/models/` folder, created after the setup process. These can be used if GSMM expansion is desired, and is not related to *de novo* GSMM creation.  
 
-    ## IMPORTANT NOTE  
+    ### IMPORTANT NOTE  
     **Files extensions are not to be modified**.  
     The same is valid for the rest of file names, unless there is no correspondance between KEGG KOs annotations and input MAG/genome:  
 
     e.g. **bin1.fasta/.fa/.fna** MAG/Genome is selected so to check KEGG annotations from file **bin1.emapper.annotations**, and to work with the **bin1.xml** genome-scale model file.  
 
+## Instruction files filling (Only for HMM/GSMM use)
 
 3) (**ONLY mandatory if HMM and GSMM steps are needed**) Fill in the textual file called "genomes.instruction", generated after the setup process.  
 Excluding the header, each line should have a **tab-separated** indication of:
@@ -51,5 +58,7 @@ If HMM-analyses are desired, these need either the `module_file.instruction` or 
     |onebm|KOs from KEGG Modules missing 1 block|(No need to fill instruction files)|
     |modules|KOs from a fixed list of KEGG Modules|(One per line indication in the `module_file.instruction` file)|
     |kos|KOs from a fixed list of orthologs|(One per line indication in the `ko_file.instruction` file)|  
+
+## KEMET script
 
 5) Launch the `kemet.py` command line script with your arguments of choice!
