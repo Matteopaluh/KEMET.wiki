@@ -21,7 +21,7 @@ The script requires an indication of the program used to generate input KEGG ann
 
 - (Optional) Pre-existing genome-scale models (GSMM or GEMs) using BiGG namespace (".xml" files) can be copied in the `KEMET/models/` folder, created after the setup process. These can be used if GSMM expansion is desired, and is not related to *de novo* GSMM creation.  
 
-    ## IMPORTANT NOTE:  
+    ## IMPORTANT NOTE  
     **Files extensions are not to be modified**.  
     The same is valid for the rest of file names, unless there is no correspondance between KEGG KOs annotations and input MAG/genome:  
 
