@@ -3,7 +3,9 @@ The program is designed to have an easier installation procedure on UNIX-based m
 
 Windows systems can use the "Windows Subsystem for Linux" extra feature, as described [here](https://learn.microsoft.com/en-us/windows/wsl/install).  
 
-## The easiest way to install KEMET using both UNIX or Windows subsystem is through the Anaconda package manager. You could see Anaconda documentation at [this link](https://docs.anaconda.com/).
+The easiest way to install KEMET using both UNIX or Windows subsystem is through the Anaconda package manager. You could see Anaconda documentation at [this link](https://docs.anaconda.com/).
+
+## Anaconda installation
 
 A quick Anaconda installation is achieved with:
 ```
@@ -11,7 +13,7 @@ wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
 bash Miniconda3-latest-Linux-x86_64.sh
 ```
 
-1) Create a new environment and install dependencies
+## Create a new environment and install dependencies
 
 With Anaconda properly set, it is possible to create an environment called "kemet" using
 ```
@@ -30,6 +32,8 @@ pip install carveme==1.4.1
 conda install -c bioconda diamond
 conda install -c bioconda prodigal
 ```
+
+## Git repository installation
 
 2) Clone the git repository in your preferred working directory, and access it.  
 It's also possible to download a compressed version directly from this GitHub repository.
