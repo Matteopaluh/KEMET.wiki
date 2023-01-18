@@ -31,7 +31,7 @@ The script requires an indication of the program used to generate input KEGG ann
     **Files extensions are not to be modified**.  
     The same is valid for the rest of file names, unless there is no correspondance between KEGG KOs annotations and input MAG/genome:  
 
-    e.g. **bin1.fasta/.fa/.fna** MAG/Genome is selected so to check KEGG annotations from file **bin1.emapper.annotations**, and to work with the **bin1.xml** genome-scale model file.  
+    e.g. **bin1.fasta/.fa/.fna** MAG/Genome should be paired with KEGG annotations from file **bin1.emapper.annotations**, and these should be used with the **bin1.xml** genome-scale model file.  
 
 ## Instruction files filling (Only for HMM/GSMM use)
 
