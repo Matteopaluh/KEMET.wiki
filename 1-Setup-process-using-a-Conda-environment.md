@@ -25,7 +25,7 @@ The script requires an indication of the program used to generate input KEGG ann
 
 - Check `KEMET/KEGG_MODULES/` folder presence as in GitHub. This is **necessary** for script usage as it contains KEGG Modules structure files (REF: [KEGG MODULE resource](https://www.genome.jp/kegg/module.html)); missing KO orthologs are deduced from these structures. Other "custom" Modules could be added to that folder, if formatted in the proper way (see [wiki](https://github.com/Matteopaluh/KEMET/wiki) about this topic).  
 
-- (Optional) Pre-existing genome-scale models (GSMM or GEMs) using BiGG namespace (".xml" files) can be copied in the `KEMET/models/` folder, created after the setup process. These can be used if GSMM expansion is desired, and is not related to *de novo* GSMM creation.  
+- (Optional) Pre-existing genome-scale models (GSMM or GEMs) using BiGG namespace (".xml" files) can be copied in the `KEMET/models/` folder, created after the setup process. These files can be used to expand existing GSMM, which is one of the two possible GSMMs options; the other viable option is *de novo* GSMM creation with extra protein coding genes discovered via HMMs.  
 
     ### IMPORTANT NOTE  
     **Files extensions are not to be modified**.  
