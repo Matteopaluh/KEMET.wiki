@@ -23,7 +23,7 @@ If necessary, rename MAGs/Genomes and FASTA headers accordingly, using:
 The script requires an indication of the program used to generate input KEGG annotation (eggNOG, KofamKOALA -both web server and command line-, KAAS and KAAS-like format are supported up to January 2023).  
 **Do not change annotations format from their original output** (truncated example files can be found in `KEMET/toy/` folder)  
 
-- Check `KEMET/KEGG_MODULES/` folder presence as in GitHub. This is **necessary** for script usage as it contains KEGG Modules structure files (REF: [KEGG MODULE resource](https://www.genome.jp/kegg/module.html)); missing KO orthologs are deduced from these structures. Other "custom" Modules could be added to that folder, if formatted in the proper way (see [wiki](https://github.com/Matteopaluh/KEMET/wiki) about this topic).  
+- Check `KEMET/KEGG_MODULES/` folder presence as in GitHub. This is **necessary** for script usage as it contains KEGG Modules structure files (REF: [KEGG MODULE resource](https://www.genome.jp/kegg/module.html)); missing KO orthologs are deduced from these structures. Other "custom" Modules could be added to that folder, if formatted in the proper way (see [wiki](https://github.com/Matteopaluh/KEMET/wiki/3-KEGG-Custom-Modules-analyses) about this topic).  
 
 - (Optional) Pre-existing genome-scale models (GSMM or GEMs) using BiGG namespace (".xml" files) can be copied in the `KEMET/models/` folder, created after the setup process. These files can be used to expand existing GSMM, which is one of the two possible GSMMs options; the other viable option is *de novo* GSMM creation with extra protein coding genes discovered via HMMs.  
 
