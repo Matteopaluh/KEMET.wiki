@@ -1,7 +1,7 @@
 KEMET allows for custom Modules to be added alongside the manually curated ones included in the KEGG MODULES database [as listed here](https://www.genome.jp/kegg/docs/module_statistics.html).
 
-KEMET Modules files (`.kk` files) use a specific format, which is generated with few modifications from the original KEGG MODULES entries.
-Custom files are to be included in the local KEMET folder, specifically in the `KEMET/KEGG_MODULES/kk_files/`.  
+KEMET Modules files (`.kk` files at `KEMET/KEGG_MODULES/kk_files/`) use a specific format, which is generated with few modifications from the original KEGG MODULES entries (`.txt` files at `KEMET/KEGG_MODULES/`).  
+Custom files are to be included with other `.kk` files in the local KEMET folder, in `KEMET/KEGG_MODULES/kk_files/`.  
 
 Any user can include other modules by generating a file with `.kk` extension and other formatting specs, listed below.
 As an example, module [M00023](https://github.com/Matteopaluh/KEMET/blob/main/KEGG_MODULES/kk_files/M00023.kk) is shown and format choices are commented.
