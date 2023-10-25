@@ -22,15 +22,12 @@ conda activate kemet
 ```  
 To install other dependencies use the following commands:
 ```
-conda install -c bioconda mafft
-conda install -c bioconda hmmer
+conda install -c bioconda mafft hmmer diamond prodigal
 pip install reframed
 
 # OPTIONAL (only if GSMM mode use is intended)
 
-pip install carveme==1.4.1
-conda install -c bioconda diamond
-conda install -c bioconda prodigal
+pip install carveme
 ```
 
 ## Git repository installation
