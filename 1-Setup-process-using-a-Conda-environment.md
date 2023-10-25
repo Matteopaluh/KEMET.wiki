@@ -33,7 +33,7 @@ The script requires an indication of the program used to generate input KEGG ann
 
     e.g. **bin1.fasta/.fa/.fna** MAG/Genome should be paired with KEGG annotations from file **bin1.emapper.annotations**, and these should be used with the **bin1.xml** genome-scale model file.  
 
-## Instruction files filling (Only for HMM/GSMM use)
+## Fill Instruction files (Only for HMM/GSMM use)
 
 3) (**ONLY mandatory if HMM and GSMM steps are needed**) Fill in the textual file called "genomes.instruction", generated after the setup process.  
 Excluding the header, each line should have a **tab-separated** indication of:
@@ -61,4 +61,4 @@ If HMM-analyses are desired, these need either the `module_file.instruction` or 
 
 ## KEMET script
 
-5) Launch the `kemet.py` command line script with your arguments of choice!
+5) Launch the `kemet.py` command line script with your arguments of choice! See the help page for details, or the initial Readme page for base usage.
