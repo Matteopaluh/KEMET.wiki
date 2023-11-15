@@ -50,7 +50,7 @@ optional arguments:
 ### _kemet.py help_
 ```
 usage: kemet.py [-h] -a {eggnog,kaas,kofamkoala} [--update_taxonomy_codes]
-                [-I PATH_INPUT] [-k] [--skip_hmm]
+                [-I PATH_INPUT] [-k] [-n] [--skip_hmm]
                 [--hmm_mode {onebm,modules,kos}]
                 [--threshold_value THRESHOLD_VALUE] [--skip_nt_download]
                 [--skip_msa_and_hmmbuild] [--retry_nhmmer] [--skip_gsmm]
@@ -81,6 +81,7 @@ optional arguments:
   -I PATH_INPUT, --path_input PATH_INPUT
                         Absolute path to input file(s) FOLDER.
   -k, --as_kegg         Return KEGG-Mapper output for the Module Completeness evaluation.
+  -n, --no_genome       Avoid checking for MAG/genome FASTA file and only use annotations for Modules Completeness evaluation..
   --skip_hmm            Skip HMM-driven search for KOs & stop after KEGG Modules Completeness evaluation.
   --hmm_mode {onebm,modules,kos}
                         
